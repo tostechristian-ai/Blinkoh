@@ -1,0 +1,16 @@
+{
+  "appId": "com.blinkoh.game",
+  "appName": "Blinkoh",
+  "webDir": "www",
+  "backgroundColor": "#020617",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1000,
+      "backgroundColor": "#020617",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    }
+  }
+}
